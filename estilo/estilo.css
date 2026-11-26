@@ -1,0 +1,12 @@
+#setaMenu.btn.botaoMenu{
+    background-color: transparent;
+    background: none;
+    color: #ffffff;
+    width: 10px;
+    height:30px;
+    border: none;
+}
+
+.navi-item.nav-link{
+    color:green;
+}

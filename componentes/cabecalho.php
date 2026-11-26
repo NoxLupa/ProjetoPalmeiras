@@ -9,40 +9,36 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>    
-    <link rel="stylesheet" href="estilo/estilo.css">
+    <link rel="stylesheet" href="/estilo/estilo.css">
 </head>
 <body>
     <!--Header-->
-    <nav class="navbar sm:navbar-expand bg-1 fg-2">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
-            <div class="drawer-header">
-                <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-            </div>
-            <div class="drawer-body">
-                <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="../index.php">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Features</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Pricing</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                </li>
-                </ul>
-            </div>
-            </dialog>
-        </div>  
-    </nav>
+    <?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora-->
+    <!---->
+    <ul class="nav nav-underline">
+        <button type="button" class="btn-icon" aria-label="Arrow">            
+            <svg class="bi" width="16" height="16" fill="currentColor" aria-hidden="true"><use href="#arrow"></use></svg>
+        </button>
+        <a class="navbar-brand" href="#">
+            <img src="images/logo1.png" alt="Logotipo do time de futebol Palmeiras">
+            <img src="images/logo2.png" alt="Logotipo da torcida organizada do time Palmeiras">
+        </a>                        
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.php">I</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Vestiário</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="../telas/feminino.php">Feminino</a>            
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="masculino.php">Masculino</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Apoiar a torcida</a>
+        </li>        
+    </ul>
 
     <!--Footer-->
     
