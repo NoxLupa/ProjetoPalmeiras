@@ -1,3 +1,6 @@
+<?php
+    namespace Projeto\Palmeiras\telas;
+?>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,7 +9,14 @@
     <title>Acessórios</title>
 </head>
 <body>
-    <?php include("componentes/cabecalho.php")?>
+    <header>
+        <?php include("../componentes/cabecalho.php")?>  
+    </header>
+    <main>
+    </main>
+    <footer>
+    </footer>
+    
     
 </body>
 </html>

@@ -1,3 +1,6 @@
+<?php
+    namespace Projeto\Palmeiras\telas;
+?>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,8 +9,46 @@
     <title>Feminino</title>
 </head>
 <body>
-    <?php include("../componentes/cabecalho.php")?>
-    <label>AAAAAAAAAAAA</label>
+    <header>
+        <?php include("../componentes/cabecalho.php")?>  
+    </header>
+
+    <ul class="listaProdutos"><!--Caixa maior-->
+            <li class="itemProduto"><!--Caixa menor-->                                   
+                <img class="imagemProduto" src="../images/shortPremium.png" alt="Shorts Premium Manchinha"></img>                                       
+                <div class="nomeProduto">Shorts Premium Manchinha</div>
+                <div class="precoProduto">R$ 100,00</div>                        
+                <button class="botaoAcao">Comprar</button>                                                                 
+            </li>
+            <li class="itemProduto"><!--Caixa menor-->                                   
+                <img class="imagemProduto" src="../images/ManchaVerde.png" alt="Camisa Malha - Mancha Verde"></img>                                       
+                <div class="nomeProduto">Mancha Verde 1983</div>
+                <div class="precoProduto">R$ 90,00</div>                        
+                <button class="botaoAcao">Comprar</button>                                                                 
+            </li>
+             <li class="itemProduto"><!--Caixa menor-->                                   
+                <img class="imagemProduto" src="../images/TrioDeFerro.png" alt="Camiseta Oversize Trio De Ferro "></img>                                       
+                <div class="nomeProduto">Oversize Trio de Ferro</div>
+                <div class="precoProduto">R$ 90,00</div>                        
+                <button class="botaoAcao">Comprar</button>                                                                 
+            </li>
+            <li class="itemProduto"><!--Caixa menor-->                                   
+                <img class="imagemProduto" src="../images/TrioDeFerro.png" alt="Camiseta Oversize Trio De Ferro "></img>                                       
+                <div class="nomeProduto">Oversize Trio de Ferro</div>
+                <div class="precoProduto">R$ 90,00</div>                        
+                <button class="botaoAcao">Comprar</button>                                                                 
+            </li>
+            <li class="itemProduto"><!--Caixa menor-->                                   
+                <img class="imagemProduto" src="../images/TrioDeFerro.png" alt="Camiseta Oversize Trio De Ferro "></img>                                       
+                <div class="nomeProduto">Oversize Trio de Ferro</div>
+                <div class="precoProduto">R$ 90,00</div>                        
+                <button class="botaoAcao">Comprar</button>                                                                 
+            </li>
+        </ul>    
+    <main>
+    </main>
+    <footer>
+    </footer>
     
 </body>
 </html>
