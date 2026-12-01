@@ -16,8 +16,7 @@
 }
 
 #telaInicio{
-    background-color: #10660a;
-    position: relative;
+    background-color: #10660a;    
     margin: 0 auto;
 }
 
@@ -25,22 +24,51 @@
     width: 100%;
     object-fit: cover;
     margin: 20px 0px 20px 0px;
-
 }
 
 #promo{
-    width: 500px;
-    object-fit: fill;
-    position: absolute;
-    background-color: red;
-
+    width: 100%;
+    text-align: center; /*aparentemente imagem se comporta como inline(texto)*/
+    margin-bottom:30px;
 }
+
+#pImg{
+    width: 1200px;/*500*/
+    height: 200px;    
+}
+
+.fotosIndex{
+    display: flex;
+    gap: 20px;
+    margin: 0px 30px 30px 30px;
+    overflow: hidden; /*Impede que o conteúdo do filho ultrapasse o do pai*/
+}
+
+.fotosIndex .fotos1{
+    max-width: 50%;
+    width: 50%;
+}
+
+.fotosIndex .fotos2{
+    max-width: 33.33%;
+    width: 33.33%;
+}
+
 
 /*trocar a cor de nav-link*/
 #navegacao .nav-link{
     color: #10660a;
     font-size: large;
     font-weight: bold;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    background-color: white;
+    color: #10660a;
+    font-weight:900;
 }
 
 .listaProdutos{

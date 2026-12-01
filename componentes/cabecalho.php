@@ -17,8 +17,13 @@
     <header>
         <ul class="nav nav-underline" id="navegacao">
             <a class="navbar-brand" href="#">
+                <h1>Loja Palmeiras Store</h1>
                 <img src="../images/logo1.png" alt="Logotipo do time de futebol Palmeiras">
+                    <a class="nav-link" href="../index.php"></a>
+                </img>
                 <img src="../images/logo2.png" alt="Logotipo da torcida organizada do time Palmeiras">
+                    <a class="nav-link" href="../index.php"></a>
+                </img>
             </a>              
             <li class="nav-item">
                 <a class="nav-link" aria-current="page" href="../telas/index.php">Página Inicial</a>
