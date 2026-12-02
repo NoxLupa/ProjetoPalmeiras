@@ -1,5 +1,5 @@
 <?php
-    namespace Projeto\Palmeiras\cabecalho;
+    namespace Projeto\Palmeiras\componentes;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -16,14 +16,10 @@
     <?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora-->
     <header>
         <ul class="nav nav-underline" id="navegacao">
-            <a class="navbar-brand" href="#">
-                <h1>Loja Palmeiras Store</h1>
-                <img src="../images/logo1.png" alt="Logotipo do time de futebol Palmeiras">
-                    <a class="nav-link" href="../index.php"></a>
-                </img>
-                <img src="../images/logo2.png" alt="Logotipo da torcida organizada do time Palmeiras">
-                    <a class="nav-link" href="../index.php"></a>
-                </img>
+            <a class="navbar-brand" href="../telas/index.php">
+                <h1 class="tituloLoja">Loja Palmeiras Store</h1>
+                <img src="../images/logo1.png" alt="Logotipo do time de futebol Palmeiras"></img>                
+                <img src="../images/logo2.png" alt="Logotipo da torcida organizada do time Palmeiras"></img>                
             </a>              
             <li class="nav-item">
                 <a class="nav-link" aria-current="page" href="../telas/index.php">Página Inicial</a>
@@ -38,9 +34,6 @@
                 <a class="nav-link" href="#">Apoiar a torcida</a>
             </li>        
         </ul>
-    </header>
-
-    <!--Footer-->
-    
+    </header>   
 </body>
 </html>

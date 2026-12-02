@@ -15,6 +15,7 @@
     <main>
     </main>
     <footer>
+        <?php include("../componentes/rodape.php")?>  
     </footer>
     
     

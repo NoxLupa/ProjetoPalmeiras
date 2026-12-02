@@ -34,64 +34,7 @@
         </figure>
     </main>    
     <footer>
-        <section id="redesSociais">
-            <img><h3>Palmeiras Store</h3></img>                
-        </section>
-        <section id="infoUtil">
-            <h3>Informações úteis</h3>
-            <br>
-            <a href="#">Formas de Pagamento</a>
-            <br>
-            <a href="#">Política de privacidade</a>
-            <br>
-            <a href="#">Política de entrega</a>
-            <br>
-            <a href="#">Política de Trocas</a>
-            <br>
-            <a href="#">Benefício Sócio Avanti</a>            
-        </section>
-        <section id="faleConosco">
-            <div>
-                <h3>Fale Conosco</h3>
-                <br>
-                <a href="#">Contato</a>
-                <br>
-                <a href="#">Perguntas frequentes</a>
-            </div>
-            <div>
-                <h3>Atendimento</h3>
-                <br>
-                <a href="#">Central de atendimento</a>
-            </div>
-        </section>
-         <section id="sobre">
-            <h3>Palmeiras</h3>
-            <br>
-            <a href="#">Sobre o clube</a>
-            <br>
-            <a href="#">Nossas lojas</a>
-            <br>
-            <a href="#">Ingressos</a>
-        </section>
-        <section id="certificado">
-            <h3>Certificado</h3>
-            <img></img>
-        </section>
-        <section id="pagamento">
-            <h3>Pagamento e segurança</h3>
-            <div class="formaPagamento">
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-                <img class="pagamento"></img>
-            </div>
-            <img></img>
-        </section>
+       <?php include("../componentes/rodape.php")?>       
     </footer>
 </body>
 </html>
