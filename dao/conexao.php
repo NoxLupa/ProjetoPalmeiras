@@ -2,13 +2,13 @@
     namespace Projeto\Palmeiras\dao;
 
 
-    class Conexão{
+    class Conexao{
         function conectar(){
             try{
-                $conn = mysqli_connect('localhost','root','','palmeirasSQL');
+                $conn = mysqli_connect('localhost','root','','projetopalmeiras');
             
                 if($conn){
-                    echo "Conectado!";
+                    //echo "Conectado!";
                     return $conn;
                 }
                 else

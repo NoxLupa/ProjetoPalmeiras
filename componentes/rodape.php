@@ -10,9 +10,12 @@
     <link rel="stylesheet" href="../estilo/estilo.css">
 </head>
     <footer id="footer">
+
         <section id="redesSociais">
-            <img id="logoFooter" src="../images/PalmeirasStore.png"></img>
-            <p class="texto"><br>Palmeiras Store a loja oficial do Palmeiras na internet.</p>
+            <div id="centralizarImg">
+                <img id="logoFooter" src="../images/PalmeirasStore.png"></img>
+            </div>
+            <p id="textoFooter"><br>Palmeiras Store a loja oficial do Palmeiras na internet.</p>         
             <div id="redesIcon">
                 <img class="rIcon" src="../images/facebookIcon.png"></img>
                 <img class="rIcon" src="../images/youtubeIcon.png"></img>
@@ -20,48 +23,49 @@
                 <img class="rIcon" src="../images/tiktokIcon.png"></img>
             </div>
         </section>
+
         <section id="infoUtil">
-            <h3>Informações úteis</h3>
-            <br>
-            <a class="texto" href="#">Formas de Pagamento</a>
-            <br>
-            <a class="texto" href="#">Política de privacidade</a>
-            <br>
-            <a class="texto" href="#">Política de entrega</a>
-            <br>
-            <a class="texto" href="#">Política de Trocas</a>
-            <br>
-            <a class="texto" href="#">Benefício Sócio Avanti</a>            
-        </section>
-        <section id="faleConosco">
-            <div>
-                <h3>Fale Conosco</h3>
-                <br>
-                <a class="texto" href="#">Contato</a>
-                <br>
-                <a class="texto" href="#">Perguntas frequentes</a>
-            </div>
-            <div>
-                <h3>Atendimento</h3>
-                <br>
-                <a class="texto" href="#">Central de atendimento</a>
+            <h3 class="topico">Informações úteis</h3>
+            <div class="enfileirar">  
+                <a class="texto" href="#">Formas de Pagamento</a>            
+                <a class="texto" href="#">Política de privacidade</a>        
+                <a class="texto" href="#">Política de entrega</a>            
+                <a class="texto" href="#">Política de Trocas</a>            
+                <a class="texto" href="#">Benefício Sócio Avanti</a>            
             </div>
         </section>
-         <section id="sobre">
-            <h3>Palmeiras</h3>
-            <br>
-            <a class="texto" href="#">Sobre o clube</a>
-            <br>
-            <a class="texto" href="#">Nossas lojas</a>
-            <br>
-            <a class="texto" href="#">Ingressos</a>
+
+        <section id="faleConosco-box">
+                <h3 class="topico">Fale Conosco</h3>      
+                <div class="enfileirar">            
+                    <a class="texto" href="#">Contato</a>        
+                    <a class="texto" href="#">Perguntas frequentes</a>
+                </div>
+
+
+                <h3 class="topico">Atendimento</h3>                
+                <div class="enfileirar">  
+                    <a class="texto" href="#">Central de atendimento</a>
+                </div>
+
+        </section>
+
+        <section id="sobre">
+            <h3 class="topico">Palmeiras</h3>       
+            <div class="enfileirar">     
+                <a class="texto" href="#">Sobre o clube</a>            
+                <a class="texto" href="#">Nossas lojas</a>
+                <a class="texto" href="#">Abra sua loja oficial</a>
+                <a class="texto" href="#">Ingressos</a>
+            </div>
         </section>
         <section id="certificado">
-            <h3>Certificado</h3>
-            <img></img>
+            <h3 class="topico">Certificado</h3>
+            <img src="../images/certificado.png"></img>
         </section>
+
         <section id="divPagamento">
-            <h3>Pagamento e segurança</h3>
+            <h3 class="topico">Pagamento e segurança</h3>
             <div id="formaPagamento">
                 <img class="pagamento" src="../images/payPalmeiras.png"></img>
                 <img class="pagamento" src="../images/payMasterCard.png"></img>

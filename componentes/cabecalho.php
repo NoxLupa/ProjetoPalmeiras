@@ -1,5 +1,6 @@
 <?php
     namespace Projeto\Palmeiras\componentes;
+    /*<?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora--> */
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -13,7 +14,6 @@
 </head>
 <body>
     <!--Header-->
-    <?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora-->
     <header>
         <ul class="nav nav-underline" id="navegacao">
             <a class="navbar-brand" href="../telas/index.php">
@@ -32,6 +32,9 @@
             </li>
             <li class="nav-item">
                 <a class="nav-link" href="#">Apoiar a torcida</a>
+            </li>
+            <li class="nav-item" id="link-login">
+                <a class="nav-link" href="../telas/cadastro.php">Entre ou cadastre-se</a>
             </li>        
         </ul>
     </header>   
