@@ -1,5 +1,17 @@
 <?php
     namespace Projeto\Palmeiras\telas;
+
+    require_once('../dao/cadastrar.php');
+    require_once('../dao/conexao.php');
+
+    use Projeto\Palmeiras\dao\Cadastrar;
+    use Projeto\Palmeiras\dao\Conexao;
+
+    $conn = new Conexao();
+    $cadastrar = new Cadastrar();
+
+    $mensagem = "";
+
 ?>
 
 <!DOCTYPE html>
@@ -7,7 +19,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Cadastro</title>
 </head>
 <body>
     <header>
@@ -15,36 +27,50 @@
     </header>
     <main>
         <section class="centralizarForm">
-            <h1><img src="../images/emocaoCadastro.png"></img></h1>
-            <h2>Cadastre-se para acompanhar nossas novidades</h2>
+            <h1><img src="../images/emocaoCadastro.png" id="img-cadastro"></img></h1>
+            <h2 class="texto-cl">Cadastre-se para acompanhar nossas novidades!</h2>
 
-            <form method = "POST">
-                <label>CPF: </label>
-                <input type="int" id="CPF" name="CPF"/><br>
+            <form method = "POST" class="form">                
+                <input type="text" id="nome" name="nome" placeholder="Nome: " class="label"/><br>      
+                <input type="int" id="CPF" name="CPF" placeholder="CPF: " class="label"/><br>          
+                <input type="text" id="telefone" name="telefone" placeholder="Telefone: " class="label"/><br>            
+                <input type="text" id="endereco" name="endereco" placeholder="Endereco: " class="label"/><br>                
+                <input type="text" id="email" name="email" placeholder="Email: " class="label"/><br>
+                <input type="text" id="senha" name="senha" placeholder="Senha: " class="label"/><br>
+                <input type="text" id="Csenha" name="Csenha" placeholder="Confirmar Senha: " class="label"/><br>
 
-                <label>Nome: </label>
-                <input type="text" id="nome" nome="nome"/><br>
+                <button class="botao-cl" name="cadastrar" type="submit">Cadastrar</button>
+                <?php
+                    if(isset($_POST['nome']) && isset($_POST['CPF']) && isset($_POST['telefone']) && isset($_POST['endereco']) &&
+                        isset($_POST['email']) && isset($_POST['senha']) && isset($_POST['Csenha']))
+                    {
+                        $CPF = $_POST['CPF'];
+                        $nome = $_POST['nome'];
+                        $telefone = $_POST['telefone'];
+                        $endereco = $_POST['endereco'];
+                        $email = $_POST['email'];                        
+                        $senha = $_POST['senha'];
+                        $Csenha = $_POST['Csenha'];
 
-                <label>Telefone: </label>
-                <input type="text" id="telefone" name="telefone"/><br>
+                        if($senha == $Csenha)
+                        {
+                            $mensagem = $cadastrar -> cadastrarUsuario($conn, $CPF, $nome, $telefone, $endereco, $email, $senha);
+                        }
+                        else
+                        {
+                            echo "Senhas não conferem!";
+                        }
+                        
 
-                <label>Endereço: </label>
-                <input type="text" id="endereco" name="endereco"/><br>
-
-                <label>Email: </label>
-                <input type="text" id="email" name="email"/><br>
-
-                <label>Senha: </label>
-                <input type="text" id="senha" name="senha"/><br>
-
-                <button type="submit">Entrar></button>
+                    }
+                    
+                ?>
+                <a class="texto-cl" href="login.php">Já tem login? Entrar.</a>
             </form>
         <section class="centralizarForm">
 
-        $mensagem = $cadastrar->cadastrarUsuário($CPF,$nome.$telefone,$endereco,$email,$senha);
-        
         <?php
-            if(isset($_POST['nome'])){
+            if(isset($_POST['cadastrar'])){                
                 echo $mensagem;
             }else{
                 echo "Preencha os Campos!";

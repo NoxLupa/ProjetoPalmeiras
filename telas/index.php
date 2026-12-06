@@ -1,7 +1,6 @@
 <?php
     namespace Projeto\Palmeiras\telas;
 
-    session_start();
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">

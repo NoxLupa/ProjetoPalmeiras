@@ -18,7 +18,7 @@ main{
 
 #navegacao{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     margin-bottom: 15px;
 }
 
@@ -498,3 +498,55 @@ main{
 
 /*============================================TELA CADASTRO============================================*/
 
+.centralizarForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    margin: 0 auto;
+    width:50%;
+    
+    border: 1px solid blue;
+}
+
+#img-cadastro{
+    width:100%;
+    border:1px solid purple;
+}
+
+.texto-cl{
+    font-size:large;
+    font-weight: 400;
+    color:#10660a;
+    text-decoration: none;
+
+    border:1px solid yellow;
+}
+
+.label{
+    width: 100%;
+    background-color: #D6E8E0;
+    border-radius: 668px;
+    border: 1px solid black;
+    margin-bottom: 20px;
+    color:#10660a;
+}
+
+.form{
+    display: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    gap:10px;
+    border: 1px solid red;
+}
+
+.botao-cl{
+    width: 60%;
+    margin: 0 auto;
+    background-color: #819F71;
+    border-radius: 17px;
+    font-weight: 600;
+    border: 1px solid black;
+}

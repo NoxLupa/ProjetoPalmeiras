@@ -1,6 +1,12 @@
 <?php
     namespace Projeto\Palmeiras\componentes;
+    session_start();
+    $_SESSION['usuario']="";
+
+    echo "SESSION: ".$_SESSION['usuario'];
+
     /*<?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora--> */
+   
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -15,6 +21,7 @@
 <body>
     <!--Header-->
     <header>
+        <?php echo $_SESSION["usuario"]?> <!--página que estou agora-->
         <ul class="nav nav-underline" id="navegacao">
             <a class="navbar-brand" href="../telas/index.php">
                 <h1 class="tituloLoja">Loja Palmeiras Store</h1>
@@ -34,8 +41,24 @@
                 <a class="nav-link" href="#">Apoiar a torcida</a>
             </li>
             <li class="nav-item" id="link-login">
-                <a class="nav-link" href="../telas/cadastro.php">Entre ou cadastre-se</a>
+                <a class="nav-link" href="../telas/cadastro.php">
+                    <?php 
+                        if($_SESSION["usuario"] == "")
+                        {
+                            echo "Entre ou cadastre-se";
+                        }
+                        else
+                        {
+                            echo "Olá, " . $_SESSION["usuario"];
+                        }
+                    ?>
+                </a>
             </li>        
+            <li class="nav-item">
+                    <?php
+                        print "<a href='../dao/logout.php' class='btn btn-danger'> Sair</a>"
+                    ?>
+            </li>
         </ul>
     </header>   
 </body>

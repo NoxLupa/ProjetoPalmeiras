@@ -3,7 +3,7 @@
     session_start();
 
     //Reseta a session
-    $_SESSION['codProduto']=0;
+    $_SESSION['codProduto'] = 0;
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">

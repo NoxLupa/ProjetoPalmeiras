@@ -1,5 +1,16 @@
 <?php
     namespace Projeto\Palmeiras\telas;
+    require_once('../dao/logar.php');
+    require_once('../dao/conexao.php');
+
+    use Projeto\Palmeiras\dao\Logar;
+    use Projeto\Palmeiras\dao\Conexao;
+
+    $conn = new Conexao();
+    $logar = new Logar();
+    $msg = "";
+
+
 ?>
 
 <!DOCTYPE html>
@@ -13,41 +24,32 @@
     <header>
         <?php include("../componentes/cabecalho.php")?>  
     </header>
-    
-    <h1>A EMOÇÃO ENTRA EM CAMPO</h1>
-    <h2>Cadastre-se para acompanhar nossas novidades</h2>
+    <main>
+        
+        <section class="centralizarForm">
+            <h1><img src="../images/emocaoCadastro.png" id="img-cadastro"></img></h1>
+            <h2 class="texto-cl">Faça login para ficar por dentro das nossas novidades!</h2>
 
-    <form method = "POST">
-        <label>CPF: </label>
-        <input type="int" id="CPF" name="CPF"/><br>
+            <form method = "POST" class="form">                                          
+                <input type="text" id="email" name="email" placeholder="Email:" class="label"/><br>
+                <input type="text" id="senha" name="senha" placeholder="Senha:" class="label"/><br>
+                <button class="botao-cl" type="submit">Login
+                    <?php
+                        if(isset($_POST['email'])){
+                            $email = $_POST['email'];
+                            $senha = $_POST['senha'];
 
-        <label>Nome: </label>
-        <input type="text" id="nome" nome="nome"/><br>
-
-        <label>Telefone: </label>
-        <input type="text" id="telefone" name="telefone"/><br>
-
-        <label>Endereço: </label>
-        <input type="text" id="endereco" name="endereco"/><br>
-
-        <label>Email: </label>
-        <input type="text" id="email" name="email"/><br>
-
-        <label>Senha: </label>
-        <input type="text" id="senha" name="senha"/><br>
-
-        <button type="submit">Entrar></button>
-    </form>
-
-    $mensagem = $cadastrar->cadastrarUsuário($CPF,$nome.$telefone,$endereco,$email,$senha);
-    
-    <?php
-        if(isset($_POST['nome'])){
-            echo $mensagem;
-        }else{
-            echo "Preencha os Campos!";
-        }
-    ?>
+                            $msg = $logar -> logarUsuario($conn, $email, $senha);
+                            //$_SESSION['usuario'] = $msg['nome'];    
+                            //echo "<br>".$msg['nome'];
+                     }
+                    ?>
+                    <a href="index.php"></a>
+                </button>
+                <a class="texto-cl" href="#">Esqueceu a senha?</a>
+            </form>
+        <section class="centralizarForm">
+    </main>
     <footer>
         <?php include("../componentes/rodape.php")?>  
     </footer>
