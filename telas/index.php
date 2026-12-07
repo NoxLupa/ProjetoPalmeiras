@@ -1,5 +1,6 @@
 <?php
     namespace Projeto\Palmeiras\telas;
+
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">

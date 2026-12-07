@@ -1,19 +1,23 @@
 <?php
     namespace Projeto\Palmeiras\componentes;
+    session_start();
+
+    //echo "SESSION: ".$_SESSION['usuario'];
+    /*<?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora--> */
+   
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cabecalho</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>    
     <link rel="stylesheet" href="../estilo/estilo.css">
 </head>
 <body>
     <!--Header-->
-    <?php echo basename($_SERVER['PHP_SELF'])?> <!--página que estou agora-->
     <header>
         <ul class="nav nav-underline" id="navegacao">
             <a class="navbar-brand" href="../telas/index.php">
@@ -32,7 +36,27 @@
             </li>
             <li class="nav-item">
                 <a class="nav-link" href="#">Apoiar a torcida</a>
+            </li>
+            <li class="nav-item" id="link-login">
+                <?php if(!isset($_SESSION['usuario'])): ?>
+                    <a class="nav-link" href="../telas/cadastro.php">
+                        <?php 
+                                echo "Entre ou cadastre-se";                            
+                        ?>
+                    </a>
+                <?php elseif (isset($_SESSION['cpf'])): ?>                    
+                    <a class="nav-link" href="../telas/minhaConta.php">
+                        <?php 
+                                echo "Olá, " . $_SESSION["usuario"];                            
+                        ?>
+                    </a>    
+                <?php endif;?>        
             </li>        
+            <li class="nav-item">
+                    <?php
+                        print "<a href='../dao/logout.php' class='botao-excluir'> Sair</a>"
+                    ?>
+            </li>
         </ul>
     </header>   
 </body>
