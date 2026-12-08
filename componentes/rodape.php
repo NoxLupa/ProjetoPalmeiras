@@ -15,7 +15,7 @@
             <div id="centralizarImg">
                 <img id="logoFooter" src="../images/PalmeirasStore.png"></img>
             </div>
-            <p id="textoFooter"><br>Palmeiras Store a loja oficial do Palmeiras na internet.</p>         
+            <p id="textoFooter"><br>Palmeiras Loja a loja semi-oficial do Palmeiras na internet.</p>         
             <div id="redesIcon">
                 <img class="rIcon" src="../images/facebookIcon.png"></img>
                 <img class="rIcon" src="../images/youtubeIcon.png"></img>

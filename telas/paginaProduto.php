@@ -1,5 +1,6 @@
 <?php
     namespace Projeto\Palmeiras\telas;
+    session_start();
     require_once('../dao/conexao.php');
     require_once('../dao/consultar.php');
 
@@ -13,12 +14,9 @@
     $idProduto = $_SESSION['codProduto'];
     
     //descarrega o id para não duplicar a página depois    
-    if(isset($_SESSION['codProduto'])){
-        unset($_SESSION['codProduto']);
-    }
-
+  
     //Puxa a matriz com os dados
-    $produto =  $consulta -> consultarProduto($conn, $idProduto);
+    $produto =  $consulta -> consultarProduto($conn, $_SESSION['codProduto']);
     $preco = number_format($produto['preco'], 2, ',', '.');
 
     //Debug
@@ -93,6 +91,12 @@
             </section>
         </div>
     </main>
+    <?php
+        if(isset($_SESSION['codProduto'])){
+            unset($_SESSION['codProduto']);
+        }
+
+    ?>
     <footer>
         <?php include("../componentes/rodape.php")?>  
     </footer>

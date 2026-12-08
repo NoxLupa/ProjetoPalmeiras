@@ -8,7 +8,7 @@
 }
 
 main{
-    border: 1px solid red;
+    /*border: 1px solid red;*/
 }
 
 /*============================================HEADER============================================*/
@@ -78,6 +78,21 @@ main{
 
 .tituloLoja{
     display: none;
+}
+#formcab{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.botao-cab{
+    width: 100%;
+    margin: 0 auto;
+    background-color: #819F71;
+    border-radius: 17px;
+    font-weight: 600;
+    color:#10660a;
+    
+    border: 1px solid black;
 }
 
 /*============================================TELA SELEÇÃO PRODUTOS============================================*/
@@ -566,6 +581,7 @@ main{
     background-color: #819F71;
     border-radius: 17px;
     font-weight: 600;
+    color:#10660a;
     
     border: 1px solid black;
 }

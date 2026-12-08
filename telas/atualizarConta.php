@@ -48,9 +48,11 @@
                         }
                     ?>
                 </button>
-                <button class="botao-conta" name="voltar" type="submit">
+                <button class="botao-conta" name="voltar" type="submit">Voltar
                     <?php
-                        print "<a href='minhaConta.php' class='label'> Voltar</a>"
+                        if(isset($_POST['voltar'])){
+                             header("Location: minhaConta.php");
+                        }
                     ?>
                 </button>
             </form>

@@ -53,9 +53,15 @@
                 <?php endif;?>        
             </li>        
             <li class="nav-item">
-                    <?php
-                        print "<a href='../dao/logout.php' class='botao-excluir'> Sair</a>"
-                    ?>
+                <form method ="POST" id="formcab">
+                    <button type="submit" class='botao-cab' name="sair">Sair
+                        <?php
+                            if(isset($_POST['sair'])){
+                                header("Location: ../dao/logout.php");                           
+                            }
+                        ?>
+                    </button>
+                </form>
             </li>
         </ul>
     </header>   

@@ -18,6 +18,6 @@
             {
                 return "<br><br>Algo deu errado!<br><br>$erro";
             }
-        }//fim do excluir veterinario
+        }//fim do excluir cliente
     }//fim da classe exluir
 ?>
