@@ -35,7 +35,7 @@
                 <a class="nav-link" href="../telas/masculino.php">Masculino</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="#">Apoiar a torcida</a>
+                <a class="nav-link" href="#">Acessórios</a>
             </li>
             <li class="nav-item" id="link-login">
                 <?php if(!isset($_SESSION['usuario'])): ?>
@@ -54,12 +54,13 @@
             </li>        
             <li class="nav-item">
                 <form method ="POST" id="formcab">
-                    <button type="submit" class='botao-cab' name="sair">Sair
+                    <button type="submit" class="botao-cab" name="sair">Sair
                         <?php
                             if(isset($_POST['sair'])){
                                 header("Location: ../dao/logout.php");                           
                             }
                         ?>
+                        </a>
                     </button>
                 </form>
             </li>

@@ -53,28 +53,22 @@
                 <label class="texto-cl">Senha:</label>
                 <input type="text" id="senha" name="senha" placeholder=<?=$msg[5]?> class="label"/><br>                
 
-                <button class="botao-conta" name="atualizar">
-                    <?php
-                        if(isset($_POST['atualizar'])){
-                            header("Location: atualizarConta.php");
-                        }
-                    ?>
-                      <a href='atualizarConta.php' class='btnText'> Atualizar</a>
+                <button class="botao-conta" name="atualizar">Atualizar
+                    <?php if(isset($_POST['atualizar'])): ?>                        
+                            <a href="atualizarConta.php"></a>
+                    <?php endif; ?>                      
                 </button>
                 <button id="btn-exlcuir" class="botao-conta" name="excluir">Excluir
                     <?php
-                    if(isset($_POST['excluir']))                
-                    {                        
-                        $msg = $del -> excluirUsuario($conn, $_SESSION['cpf']);
-                        header("Location: ../dao/logout.php");                        
-                        exit;//igual o break do if      
-                    }
+                        if(isset($_POST['excluir']))                
+                        {                           
+                            $msg = $del -> excluirUsuario($conn, $_SESSION['cpf']);
+                            header("Location: ../dao/logout.php");  
+                        }
                     ?>
                 </button>
             </form>
-        </section class="centralizarForm">
-        <?php?>
-            
+        </section class="centralizarForm">                    
     </main>
     <footer>
         <?php include("../componentes/rodape.php")?>  
